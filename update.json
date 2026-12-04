@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3.7",
-  "url": "https://github.com/JibbeGreen/MediaTools-Releases/releases/download/v1.0.3.7/MediaTools_1.0.3.7_x64.msix",
-  "releaseNotes": "Best Publish Time Tool & Minor Improvements",
-  "sha256": "D2F32CECC51748079288F44FEDE1908925D32488550AC00A796464C1686B0B68"
+  "version": "1.0.3.8",
+  "url": "https://github.com/JibbeGreen/MediaTools-Releases/releases/download/v1.0.3.8/MediaTools_1.0.3.8_x64.msix",
+  "releaseNotes": "Stream Overlay, TTS, Trim Improvements, App Icon Transparency Fix",
+  "sha256": "B07D7AF8A08DEF0F79C3633143C5CED6AF1C5B855938E0CE193F402BA46EB1BC"
 }
