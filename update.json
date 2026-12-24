@@ -1,6 +1,6 @@
 {
-  "version": "1.0.4.1",
-  "url": "https://github.com/JibbeGreen/MediaTools-Releases/releases/download/v1.0.4.1/MediaTools_1.0.4.1_x64.msix",
-  "releaseNotes": "Thumbnail Download, Better Trim, New Resize, More Stream Overlay Widgets & Copy Widget Logic",
-  "sha256": "94839A4B94416B0DCCE2F43AD0336ADE5598B09F9CF76C5AE7DF85893DE2F83A"
+  "version": "1.0.4.2",
+  "url": "https://github.com/JibbeGreen/MediaTools-Releases/releases/download/v1.0.4.2/MediaTools_1.0.4.2_x64.msix",
+  "releaseNotes": "Dock or Window Tools",
+  "sha256": "0B4A57A059CB5B282D46F3938D70F1F9636F9ACF1FE9D9D32D5063542CF540BD"
 }
