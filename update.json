@@ -1,6 +1,6 @@
 {
-  "version": "1.0.4.2",
-  "url": "https://github.com/JibbeGreen/MediaTools-Releases/releases/download/v1.0.4.2/MediaTools_1.0.4.2_x64.msix",
-  "releaseNotes": "Dock or Window Tools",
-  "sha256": "0B4A57A059CB5B282D46F3938D70F1F9636F9ACF1FE9D9D32D5063542CF540BD"
+  "version": "1.0.4.3",
+  "url": "https://github.com/JibbeGreen/MediaTools-Releases/releases/download/v1.0.4.3/MediaTools_1.0.4.3_x64.msix",
+  "releaseNotes": "Reorderable Sidebar, Frames Media Tool & Improved Stream Manager",
+  "sha256": "D7DBB5F716F91D0929639FCD4D4F90B7B1235E70DC86B1477321B6399EDDC28E"
 }
